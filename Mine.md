@@ -14,6 +14,7 @@
 - [OSUplayer!](https://github.com/Troogle/OSUplayer) - 
   A Player 4 All Osuers!
 - [Win2go assistant](https://github.com/nkc3g4/wtg-assistant)
+- [shadowsocksr C# - SSR](https://github.com/shadowsocksr/shadowsocksr-csharp)
 
 ## 想参加的开源项目
 - [osu!web](https://github.com/ppy/osu-web) - 
