@@ -1,4 +1,4 @@
-Welcome to the inkydragon.github.io wiki!
+Welcome to the 0u0 's wiki!
 =
 
 ~~其实根本没有什么wiki~~ 
