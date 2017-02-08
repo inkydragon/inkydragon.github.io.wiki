@@ -1,2 +1,2 @@
 #### A list of 0u0 's stars    
-[@0u0'Blog](https://inkydragon.github.io/) | [@Awesome-Debug](https://github.com/Awesome-Debug)
+[Blog @0u0](https://inkydragon.github.io/) | [Github @Awesome-Debug](https://github.com/Awesome-Debug)
