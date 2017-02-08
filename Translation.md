@@ -10,6 +10,8 @@
 - [用 LaTeX 排版技术书籍](https://github.com/chenshuo/typeset)
 - [Begin LaTeX in minutes](https://github.com/VoLuong/Begin-Latex-in-minutes) - 
   :bowtie: Brief Intro to LaTeX for beginners that helps you use LaTeX with ease. Comments and Contributions are welcomed 👍
+- [CUMCMThesis](https://github.com/latexstudio/CUMCMThesis) - 
+  2016全国大学生数学建模竞赛LaTeX论文模板
 
 ### 翻译工具
 - [wordsworth](https://github.com/0jag/wordsworth) - Python 文本处理工具 - 
