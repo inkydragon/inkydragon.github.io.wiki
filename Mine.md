@@ -23,6 +23,8 @@
   新版的科创论坛 - nkc2 community project
 - [Cataclysm: Dark Days Ahead](https://github.com/CleverRaven/Cataclysm-DDA) - 
   Dark Days Ahead. A fork/variant of Cataclysm Roguelike by Whales.
+- [Linux中国翻译项目](https://github.com/LCTT/TranslateProject)
+- [Abp翻译文档](https://github.com/ABPFrameWorkGroup/AbpDocument2Chinese)
 
 ## Others
 - [飞天项目: 了解伊斯兰](https://github.com/indaigo/feitian) - 
@@ -33,3 +35,10 @@
   一个有趣的图片合成工具（生成的图片在QQ缩略图与大图表现不同） https://bupt-hjm.github.io/fun-photo-combine/
 - [XX-Net](https://github.com/XX-net/XX-Net) - 一键GAE代理 - 
   a web proxy tool
+
+## Tools
+- [HaboMalHunter](https://github.com/indaigo/feitian)
+- [lambda-view](https://github.com/Jianru-Lin/lambda-view)  
+  A New Tool for Reading JavaScript Code in 2017
+- [angr](https://github.com/angr/angr)  
+  The next-generation binary analysis platform from UC Santa Barbara's Seclab!
