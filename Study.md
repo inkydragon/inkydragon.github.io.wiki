@@ -52,6 +52,8 @@
 ### CTF
 - [ctf-tools](https://github.com/zardus/ctf-tools) - 
   Some setup scripts for security research tools.
+- [CTF-Reference](https://github.com/Vancir/CTF-Reference)
+- [resources](https://github.com/ctfs/resources)
 
 ## System
 - [PiscisOS](https://github.com/tishion/PiscisOS) - 
